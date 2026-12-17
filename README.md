@@ -3,7 +3,6 @@
 ![Language](https://img.shields.io/badge/Language-C-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20(Win32)-0078D6)
 ![Dependencies](https://img.shields.io/badge/Dependencies-None-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 **DropNES** es un emulador de **Nintendo Entertainment System (NES)** ligero, escrito desde cero en un único archivo de **C puro** usando exclusivamente la **Win32 API** (sin SDL2, Raylib ni librerías externas).
 
@@ -81,4 +80,4 @@ Este repositorio contiene únicamente el código fuente de **DropNES**. **No inc
 
 ## Licencia
 
-Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo `LICENSE` para más detalles.
+Este proyecto se distribuye bajo la licencia **GNU GPL v3.0**. Consulta el archivo `LICENSE` para más detalles.
